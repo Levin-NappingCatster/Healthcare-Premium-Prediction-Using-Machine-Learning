@@ -30,7 +30,7 @@ to improve prediction accuracy.
 
 ## 🎯 Features
 
-✅ End-to-End ML Pipeline
+✅ End-to-End ML Model Building 
 ✅ Data Preprocessing & Feature Engineering
 ✅ Risk Score Normalization
 ✅ Multiple Trained ML Models
@@ -63,6 +63,7 @@ to improve prediction accuracy.
 * Feature Scaling
 * Risk Normalization
 * Model Training
+* Error Analysis
 * Model Serialization
 
 ---
